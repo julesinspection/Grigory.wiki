@@ -3,3 +3,6 @@
 
 ![](https://github.com/julesinspection/Grigory/blob/main/LR1/01_A0.png)
 Предложение: Программист верстает сайт по дедлайну из дизайна и картинок при помощи языков программирования
+# Class Diagram
+![](http://www.plantuml.com/plantuml/png/JOwzgiCm34Rdw2b4fdkX3v6cNGk13fs5BHmH_mJ9faFfkzSG2bqFX_DzarNIsb84soJlf9JGHJB35mmpkIreQTbVIYoAZrKgmt1MBS-3pB4hNIpgMN_H6uxAk6W9IYcnZaY6I-_2bqaE62c7He4DRhInOTlntbVmxyec8Pzm4LURilttvYgUqOcwo31nzltt1m00)
+# Usecase Diagram
